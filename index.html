@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hafif Company</title>
+
+    <!-- CSS External -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+    <!-- Header Content -->
+    <header class="navbar">
+        <div class="navbar-container">
+            <!-- Logo -->
+            <div class="logo">
+                <img src="https://tse1.explicit.bing.net/th/id/OIP.tR2L_obcj0yLanUw3fAqhwHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Logo" style="height:56px;width:56px;border-radius:50%;object-fit:cover;" />
+            </div>
+
+            <!-- Desktop Navigation -->
+            <nav class="desktop-nav">
+                <ul class="nav-links">
+                    <li><a href="#home-page" class="nav-link">Home</a></li>
+                    <li><a href="#our-profile-page" class="nav-link">Our Profile</a></li>
+                    <li><a href="#portfolio-page" class="nav-link">Portfolio</a></li>
+                    <li><a href="#message-us-page" class="nav-link">Message Us</a></li>
+                </ul>
+            </nav>
+
+            <!-- Mobile Menu Button -->
+            <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                <span class="menu-icon"></span>
+                <span class="menu-icon"></span>
+                <span class="menu-icon"></span>
+            </button>
+        </div>
+    </header>
+
+    <hr />
+
+    <!-- Main Content -->
+    <main>
+        <!-- Home Page -->
+        <section id="home-page" class="min-h-[500px] text-center content-center">
+            <h2 class="text-xl font-bold" id="welcome-speech">Welcome to Our Website</h2>
+            <p class="mt-2">We are glad to have you here. Explore our services and offerings.</p>
+        </section>
+
+        <hr />
+
+        <!-- Our Headquarter -->
+        <section id="our-headquarter" class="min-h-[400px] py-12 text-center">
+            <h2 class="text-2xl font-bold mb-8">Our Headquarter</h2>
+            <div class="flex flex-wrap justify-center gap-8 px-4">
+                <!-- Jakarta -->
+                <div class="w-48 h-48 rounded-full bg-gray-100 flex flex-col items-center justify-center shadow-lg">
+                    <div class="w-32 h-32 bg-blue-200 rounded-full mb-2 flex items-center justify-center">
+                        <span class="text-4xl">🏙️</span>
+                    </div>
+                    <h3 class="font-semibold">Jakarta</h3>
+                </div>
+                
+                <!-- Bandung -->
+                <div class="w-48 h-48 rounded-full bg-gray-100 flex flex-col items-center justify-center shadow-lg">
+                    <div class="w-32 h-32 bg-green-200 rounded-full mb-2 flex items-center justify-center">
+                        <span class="text-4xl">🌄</span>
+                    </div>
+                    <h3 class="font-semibold">Bandung</h3>
+                </div>
+                
+                <!-- Surabaya -->
+                <div class="w-48 h-48 rounded-full bg-gray-100 flex flex-col items-center justify-center shadow-lg">
+                    <div class="w-32 h-32 bg-yellow-200 rounded-full mb-2 flex items-center justify-center">
+                        <span class="text-4xl">🌉</span>
+                    </div>
+                    <h3 class="font-semibold">Surabaya</h3>
+                </div>
+            </div>
+        </section>
+
+        <hr />
+
+        <!-- Our Profile Page -->
+        <section id="our-profile-page" class="min-h-[500px] text-center content-center">
+            <h2 class="text-xl font-bold">About Hafif Company</h2>
+            <p class="mt-2">Hafif Company is dedicated to providing top-notch services in various domains.</p>
+        </section>
+
+        <hr />
+
+        <!-- Portfolio Page -->
+        <section id="portfolio-page" class="min-h-[500px] text-center content-center">
+            <h2 class="text-xl font-bold">Our Portfolio</h2>
+            <p class="mt-2">Take a look at our diverse range of projects that showcase our skills and expertise.</p>
+        </section>
+
+        <hr />
+
+        <!-- Message Us Page -->
+        <section id="message-us-page" class="min-h-[500px] p-8">
+            <h2 class="text-xl font-bold mb-4">Message Us</h2>
+            
+            <div class="form-section">
+                <form id="msg-form">
+                    <div style="margin-bottom:12px;">
+                        <label for="nama">Nama</label> :
+                        <input type="text" id="nama" name="nama" placeholder="Nama" required />
+                    </div>
+                    <div style="margin-bottom:12px;">
+                        <label for="tgl">Tanggal Lahir</label> :
+                        <input type="date" id="tgl" name="tgl" required />
+                    </div>
+                    <div style="margin-bottom:12px;">
+                        <label>Jenis Kelamin</label> :
+                        <input type="radio" id="laki" name="jk" value="Laki-Laki" required /> <label for="laki">Laki-Laki</label>
+                        <input type="radio" id="perempuan" name="jk" value="Perempuan" /> <label for="perempuan">Perempuan</label>
+                    </div>
+                    <div style="margin-bottom:12px;">
+                        <label for="pesan">Pesan</label> :
+                        <textarea id="pesan" name="pesan" placeholder="Pesan" rows="4" required></textarea>
+                    </div>
+                    <button type="submit" class="px-4 py-2 bg-blue-500 text-white rounded">Submit</button>
+                </form>
+                <div class="result-box" id="msg-result">
+                    <b>Current time</b> : <span id="current-time"></span><br><br>
+                    <b>Nama</b> : <span id="result-nama"></span><br>
+                    <b>Tanggal Lahir</b> : <span id="result-tgl"></span><br>
+                    <b>Jenis Kelamin</b> : <span id="result-jk"></span><br>
+                    <b>Pesan</b> : <span id="result-pesan"></span><br>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <hr />
+
+    <!-- Footer Content -->
+    <footer>
+        <span> @2025 Hafif Company</span>
+    </footer>
+
+    <!-- Javascript External -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
